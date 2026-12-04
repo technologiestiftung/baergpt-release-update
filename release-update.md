@@ -10,9 +10,6 @@ Die Antworten werden präziser. Im Reasoning-Modus kannst du die Denkschritte de
 ## 📊 Tabellen exportieren
 Tabellen aus dem Chat lassen sich jetzt als Excel- oder CSV-Datei herunterladen.
 
-## 📝 Dokumente umbenennen
-Hochgeladene Dokumente kannst du nachträglich umbenennen.
-
 ## ⌨️ Frühere Eingaben per Pfeiltaste
 Mit ↑ und ↓ rufst du frühere Eingaben im Chatfeld wieder auf.
 
