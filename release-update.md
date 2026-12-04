@@ -1,16 +1,24 @@
-## 🧠 Neue Modelle: Mistral Large 4 und GLM 5.3
-BärGPT arbeitet ab sofort mit Mistral Large 4 und GLM 5.3. Die Antworten sind präziser und die Denkschritte des Modells lassen sich im Reasoning-Modus übersichtlich aufklappen und nachvollziehen.
+## ⚠️ Hinweis zur gestrigen E-Mail
+Die E-Mail zu den Neuerungen wurde gestern teilweise fehlerhaft angezeigt. Wir bitten das zu entschuldigen. Die Neuerungen findest du hier noch einmal übersichtlich.
 
-## 📊 Tabellen als Excel oder CSV exportieren
-Tabellen, die BärGPT im Chat erstellt, lassen sich jetzt direkt als Excel- oder CSV-Datei herunterladen und weiterbearbeiten.
+## 🚔 Aktuelle Probleme bei der Berliner Polizei
+Nutzer:innen der Berliner Polizei können BärGPT derzeit nur eingeschränkt verwenden. Wir arbeiten bereits gemeinsam mit der IT der Polizei an einer Lösung und melden uns, sobald es Neuigkeiten gibt.
+
+Release-Überblick
+
+## 🧠 Neue Modelle: Mistral Large 4 und GLM 5.3
+Die Antworten werden präziser. Im Reasoning-Modus kannst du die Denkschritte des Modells aufklappen und nachvollziehen.
+
+## 📊 Tabellen exportieren
+Tabellen aus dem Chat lassen sich jetzt als Excel- oder CSV-Datei herunterladen.
 
 ## 📝 Dokumente umbenennen
-Hochgeladene Dokumente können jetzt nachträglich umbenannt werden. So bleibt die Dateisammlung übersichtlich.
+Hochgeladene Dokumente kannst du nachträglich umbenennen.
 
 ## ⌨️ Frühere Eingaben per Pfeiltaste
-Mit den Pfeiltasten nach oben und unten lassen sich frühere Eingaben im Chatfeld wieder aufrufen. Praktisch, um eine Frage leicht abgewandelt erneut zu stellen.
+Mit ↑ und ↓ rufst du frühere Eingaben im Chatfeld wieder auf.
 
 ## ✏️ Erklärung zur Barrierefreiheit
-BärGPT hat jetzt eine eigene Seite mit der Erklärung zur Barrierefreiheit.
+BärGPT hat jetzt eine eigene Seite dazu.
 
-[Release 1.16](https://github.com/technologiestiftung/baergpt/releases/tag/v1.16.0) · 11. November 20267
+4. Dezember 2026
