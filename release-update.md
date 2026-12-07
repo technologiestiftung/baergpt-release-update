@@ -1,13 +1,13 @@
-## ⚠️ Hinweis zur gestrigen E-Mail
-Die E-Mail zu den Neuerungen wurde gestern teilweise fehlerhaft angezeigt. Wir bitten das zu entschuldigen. Die Neuerungen findest du hier noch einmal übersichtlich.
-
 ## 🧠 Neue Modelle: Mistral Large 4 und GLM 5.3
-Die Antworten werden präziser. Im Reasoning-Modus kannst du die Denkschritte des Modells aufklappen und nachvollziehen.
+Die Antworten werden besser. Im Reasoning-Modus kannst du die Denkschritte des Modells aufklappen und nachvollziehen.
 
-## 📊 Tabellen exportieren und  Prompteingaben per Pfeiltaste
-Tabellen aus dem Chat lassen sich jetzt als Excel- oder CSV-Datei herunterladen. Mit ↑ und ↓ rufst du frühere Eingaben im Chatfeld wieder auf.
+## 🗑️ Chats einfacher löschen
+Mit Shift + Klick wählst du mehrere Chats im Verlauf aus und löschst sie gemeinsam. Du kannst auch alle Chats auf einmal löschen. 
 
-## ✏️ Erklärung zur Barrierefreiheit
-BärGPT hat jetzt eine eigene Seite dazu.
+## 📊 Prompteingaben per Pfeiltaste
+Mit ↑ und ↓ rufst du frühere Eingaben im Chatfeld wieder auf.
 
-[Release 1.16](https://github.com/technologiestiftung/baergpt/releases/tag/v1.16.0)  4. Dezember 2026
+## 💻 Übersichtlichere Code-Blöcke
+Code in Antworten wird jetzt farblich hervorgehoben und ist dadurch besser lesbar.
+
+[Release 1.17](https://github.com/technologiestiftung/baergpt/releases/tag/v1.17.0) - 7. Dezember 2026
